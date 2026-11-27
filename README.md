@@ -4,7 +4,7 @@ Technical Account Manager and Senior Solutions Consultant with 9+ years of exper
 
 ### 💼 Work
 
-- **Technical Account Manager @ Criteo:** Driving yield optimization, technical troubleshooting and performance solutions across Criteo SSP.
+- **Technical Account Manager @ Criteo:** Driving SSP yield optimization, technical troubleshooting and performance solutions.
 - **ex-Googler** Product expert in Google Ads & Analytics, mobile advertising and measurement solutions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-arquesv/)
