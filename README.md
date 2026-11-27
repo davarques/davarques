@@ -11,7 +11,7 @@ Technical Account Manager and Senior Solutions Consultant with 9+ years of exper
 
 ### 💻 Technical experience
 
-- **Data Analytics @ Ironhack grad** Completed a bootcamp covering Python, SQL, statistics, Tableau, Looker, APIs, machine learning and web scraping.
+- **Data Analytics @ Ironhack grad** Bootcamp covering Python, SQL, statistics, Tableau, Looker, APIs, machine learning and web scraping.
 - **Software Development & Testing Bachelor @ UOC:** Currently in 1st year, studying Fundamentals of Programming.
 
 ### 🛠️ Languages & Technologies
